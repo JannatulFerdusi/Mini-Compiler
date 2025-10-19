@@ -1,0 +1,55 @@
+# depslib dependency file v1.0
+1760854926 source:c:\users\user\documents\database\minicompiler\codegen.cpp
+	"codegen.h"
+	<iostream>
+	<sstream>
+	<map>
+	<cctype>
+
+1760854021 c:\users\user\documents\database\minicompiler\codegen.h
+	<vector>
+	<string>
+
+1760734201 source:c:\users\user\documents\database\minicompiler\lexer.cpp
+	"lexer.h"
+	<cctype>
+
+1760734162 c:\users\user\documents\database\minicompiler\lexer.h
+	<string>
+	<vector>
+	"token.h"
+
+1760734025 c:\users\user\documents\database\minicompiler\token.h
+	<string>
+
+1760736121 source:c:\users\user\documents\database\minicompiler\main.cpp
+	<iostream>
+	<sstream>
+	"lexer.h"
+	"parser.h"
+	"symboltable.h"
+	"codegen.h"
+	"token.h"
+
+1760850995 c:\users\user\documents\database\minicompiler\parser.h
+	<vector>
+	<string>
+	"token.h"
+	"symboltable.h"
+
+1760731493 c:\users\user\documents\database\minicompiler\symboltable.h
+	<string>
+	<unordered_map>
+	<iostream>
+
+1760854955 source:c:\users\user\documents\database\minicompiler\parser.cpp
+	"parser.h"
+	<iostream>
+	<sstream>
+	<stack>
+	<algorithm>
+	<cctype>
+
+1760731514 source:c:\users\user\documents\database\minicompiler\symboltable.cpp
+	"symboltable.h"
+
